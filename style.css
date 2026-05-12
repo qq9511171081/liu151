@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0d1117;
+  color: white;
+  text-align: center;
+}
+
+.game-board {
+  width: 420px;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  gap: 20px;
+  justify-content: center;
+}
+
+.hole {
+  width: 120px;
+  height: 120px;
+  background: #161b22;
+  border-radius: 50%;
+  position: relative;
+  overflow: hidden;
+  border: 3px solid #58a6ff;
+}
+
+.mole {
+  width: 80px;
+  height: 80px;
+  background: brown;
+  border-radius: 50%;
+  position: absolute;
+  bottom: -100px;
+  left: 20px;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.mole.up {
+  bottom: 20px;
+}
+
+button {
+  padding: 12px 24px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
